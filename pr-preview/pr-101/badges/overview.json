@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "status": "published • 2e6f826",
+  "build": "passed • 2e6f826",
+  "commit": "2e6f826",
+  "storybookVersion": "deployed",
+  "storiesCount": 1,
+  "componentsCount": 1,
+  "totalComponents": 12,
+  "coveragePercent": 8,
+  "docsCount": 0,
+  "hasStoriesData": true,
+  "tests": null,
+  "generatedAt": "2026-12-06T23:53:40.057Z"
+}
